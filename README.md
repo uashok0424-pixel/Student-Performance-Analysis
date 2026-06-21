@@ -23,162 +23,80 @@ This dashboard helps users understand student marks, percentages, attendance rec
 
 ## Dataset Information
 
-The dataset contains the following fields:
+The dataset contains student academic records including:
 
 * Student ID
 * Student Name
-* OS Marks
+* Operating Systems Marks
 * DBMS Marks
 * Java Marks
-* Attendance
+* Attendance Percentage
 * Total Marks
-* Percentage
+* Overall Percentage
 
 ---
 
-## SQL Operations Performed
+## Key Performance Indicators (KPIs)
 
-### Database Creation
-
-* Created Student Analysis Database
-* Created Students Table
-
-### Data Manipulation
-
-* Inserted Student Records
-* Retrieved Student Information
-* Updated Student Performance Data
-
-### Analysis Queries
-
-* Student Marks Analysis
-* Total Marks Calculation
-* Percentage Calculation
-* Topper Identification
+* Total Students
+* Average Percentage
+* Highest Scorer
 * Attendance Analysis
+* Subject-wise Performance
+* Student Ranking
 
 ---
 
-## Python Analysis
-
-Python was used to perform data analysis and create visualizations.
-
-### Features
-
-* Student Performance Analysis
-* Attendance Analysis
-* Above Average Student Analysis
-* Data Visualization using Matplotlib
-
----
-
-## Tableau Dashboard
-
-The Tableau Dashboard provides:
+## Dashboard Visualizations
 
 ### Total Marks Analysis
 
-Displays student-wise total marks using bar charts.
+Displays total marks obtained by each student.
 
 ### Percentage Analysis
 
-Shows percentage comparison among students.
+Shows overall percentage comparison among students.
 
-### Performance Distribution
+### Student Distribution
 
-Visualizes overall student performance using charts.
+Visualizes student performance distribution using charts.
 
-### Interactive Dashboard
+### Attendance Insights
 
-Combines multiple visualizations into a single dashboard for better analysis.
-
----
-
-## Project Structure
-
-Student-Performance-Analysis
-
-dashboard/
-
-* Student_Performance_Dashboard.twb
-
-dataset/
-
-* students.csv
-
-python_analysis/
-
-* analysis.py
-
-screenshots/
-
-* dashboard.png
-* attendance_analysis.png
-* topper_analysis.png
-* python_chart.png
-* python_output.png
-* Student_table.png
-* above_avg.png
-
-sql_queries/
-
-* queries.sql
-
-README.md
+Analyzes attendance records and their impact on performance.
 
 ---
 
-## Key Insights
+## Business Insights
 
-* Arjun achieved the highest total marks.
-* Percentage analysis helps compare student performance effectively.
-* Attendance data provides additional performance insights.
-* Tableau dashboards offer an interactive data visualization experience.
-* SQL and Python were used together to generate meaningful insights.
+* Students with higher attendance generally achieved better scores.
+* Academic performance varies significantly across students.
+* Percentage analysis helps identify top performers.
+* Dashboard enables quick monitoring of student progress.
 
 ---
 
-## Future Enhancements
+## Live Dashboard
 
-* Add larger datasets.
-* Implement advanced Tableau dashboards.
-* Integrate Machine Learning models.
-* Create predictive performance analysis.
-* Deploy dashboard online.
+🔗 Tableau Public Dashboard:
 
+https://public.tableau.com/app/profile/ashok.ummaka/viz/Student_Performance_Dashboard_17820196611090/Dashboard1?publish=yes
 
-## Learning Outcomes
+---
 
-Through this project I learned:
+## GitHub Repository
 
-* Database Management using MySQL
-* SQL Query Writing
-* Data Cleaning and Analysis
-* Data Visualization with Python
-* Dashboard Development using Tableau
-* Project Documentation
-* GitHub Project Management
+🔗 GitHub Repository:
+
+https://github.com/uashok0424-pixel/Student-Performance-Analysis
 
 ---
 
 ## Author
 
-Ashok Ummaka
+**Ashok Ummaka**
 
-Aspiring Software Engineer | Data Analyst
+Aspiring Data Analyst | Python | SQL | Tableau | Java | DSA
 
-### Skills
+LinkedIn: Add your LinkedIn profile link here.
 
-* Python
-* SQL
-* Java
-* Tableau
-* Data Structures & Algorithms
-* Data Analysis
-* Database Management Systems
-
----
-
-## License
-
-This project is developed for educational and portfolio purposes.
